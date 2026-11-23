@@ -1,0 +1,9 @@
+package com.igorkan.modules.sliding_win_dq_d58
+
+object Invariants {
+    fun ensureTrue(cond: Boolean) {
+        if (!cond) {
+            throw ModException(ErrorCode.INVARIANT_VIOLATION, "invariant check failed")
+        }
+    }
+}
