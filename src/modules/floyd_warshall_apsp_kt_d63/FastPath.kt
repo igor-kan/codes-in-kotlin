@@ -1,0 +1,11 @@
+package com.igorkan.modules.floyd_warshall_apsp_kt_d63
+
+object FastPath {
+    fun quickFold(a: LongArray): Long {
+        var h = 1469598103934665603L
+        for (v in a) {
+            h = (h xor v) * 1099511628211L
+        }
+        return h
+    }
+}
